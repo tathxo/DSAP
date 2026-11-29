@@ -115,7 +115,7 @@ namespace DSAP.Helpers
         internal static void InitPauseHook()
         {
             if (!SaveLoadHelper.SettingsLoaded)
-                App.ControlsContext.PauseInGestureMenu = true; // default to true, will also run the hook if it hasn't yet
+                App.ControlsContext.PauseInGestureMenu = false; // default to false, will also run the hook if it hasn't yet
             else
                 MakePauseHook(App.ControlsContext.PauseInGestureMenu);
         }

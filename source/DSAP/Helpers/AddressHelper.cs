@@ -785,7 +785,7 @@ namespace DSAP.Helpers
                         if (will_popup)
                         {
                             var itemToReceive = App.AllItemsByApId[(int)item.ItemId];
-                            if (App.DSOptions.IncomingWeaponUpgradeSteps > 0 && itemToReceive.UpgradeType != ItemUpgrade.None && itemToReceive.Category != DSItemCategory.Armor)
+                            if (itemToReceive.UpgradeType != ItemUpgrade.None && itemToReceive.Category != DSItemCategory.Armor)
                             {
                                 itemToReceive = MiscHelper.UpgradeItem(itemToReceive, true);
                             }

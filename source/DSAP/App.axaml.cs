@@ -1581,7 +1581,7 @@ public partial class App : Application
                 Client.AddOverlayMessage($"Received {itemToReceive.Name} ({itemToReceive.ApId})");
 
                 Log.Logger.Verbose($"Attempting to upgrade item: '{itemToReceive.ApId}' {itemToReceive.Name} from loc {e.LocationId}.");
-                if (DSOptions.IncomingWeaponUpgradeSteps > 0 && itemToReceive.UpgradeType != ItemUpgrade.None && itemToReceive.Category != DSItemCategory.Armor)
+                if (itemToReceive.UpgradeType != ItemUpgrade.None && itemToReceive.Category != DSItemCategory.Armor)
                 {
                     itemToReceive = MiscHelper.UpgradeItem(itemToReceive, true);
                 }

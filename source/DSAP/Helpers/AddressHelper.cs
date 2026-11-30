@@ -1117,6 +1117,26 @@ namespace DSAP.Helpers
                         key_items.Remove(((int)itemid, (DSItemCategory)itemcat));
                     }
                 }
+                // go through lordvessel items, and mark them received correctly if they've been placed, also
+                List<(int placeflag, string longItemName)> lv_items =
+                [
+                    (11800100, "Lordvessel"),
+                    (11800201, "Lord Soul (Nito)"),
+                    (11800202, "Lord Soul (Bed of Chaos)"),
+                    (11800203, "Bequeathed Lord Soul Shard (Four Kings)"),
+                    (11800204, "Bequeathed Lord Soul Shard (Seath)"),
+                ];
+
+                foreach (var item in lv_items)
+                {
+                    if (isFlagOnInBuffer(flags, item.placeflag))
+                    {
+                        var thisitem = App.AllItems.Find(x => x.Name == item.longItemName);
+                        if (thisitem != null)
+                            key_items.Remove((thisitem.Id, thisitem.Category));
+                    }
+                }
+
                 if (!MiscHelper.IsInGame())
                     return;
                 Task.Run(() =>

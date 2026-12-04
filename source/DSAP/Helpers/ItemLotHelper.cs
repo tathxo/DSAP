@@ -1231,7 +1231,16 @@ namespace DSAP.Helpers
                         if (target_item != null)
                         {
                             int target_item_apid = target_item.ApId;
-                            localRandoMap.Add(loc, target_item_apid);
+
+                            if (!localRandoMap.TryAdd(loc, target_item_apid))
+                            {
+                                if (nextSlot.Id != 11110340 && nextSlot.Id != 11110055) // if not KttS or WSS, put a warning; if it is, then do a verbose msg instead
+                                    Log.Logger.Warning($"Couldn't add item to local rando map for loc={loc}, item apid={target_item_apid}, nsid={nextSlot.Id}");
+                                else
+                                    Log.Logger.Verbose($"Couldn't add item to local rando map for loc={loc}, item apid={target_item_apid}, nsid={nextSlot.Id} (ktts/wss)");
+                            }
+
+
                             Log.Logger.Verbose($"mapping locid={loc} ({origLocalRandoList.Find(x => x.Id == loc).Name}) to loc '{nextSlot.Name}'; item='{target_item.Name}'");
                         }
                         else

@@ -350,13 +350,13 @@
     "Name": "Grant - Paladin Leeroy",
     "Flag": 50006550,
     "ItemLotParamId": 6550,
-    "Id": 11110488
+    "Id": 11119999
   },
   {
     "Name": "Sanctus - Paladin Leeroy",
     "Flag": 50006550,
     "ItemLotParamId": 6551,
-    "Id": 11110488
+    "Id": 11119999
   },
   {
     "Name": "Humanity - Paladin Leeroy",
@@ -369,12 +369,6 @@
     "Flag": 50006570,
     "ItemLotParamId": 6570,
     "Id": 11110319
-  },
-  {
-    "Name": "Crest Shield",
-    "Flag": 50007020,
-    "ItemLotParamId": 7020,
-    "Id": 11110077
   },
   {
     "Name": "DG: Black Bow of Pharis - Pharis Drop",
@@ -2685,25 +2679,25 @@
     "Name": "Helm of Favor",
     "Flag": 51510080,
     "ItemLotParamId": 1510080,
-    "Id": 11113999
+    "Id": 11119999
   },
   {
     "Name": "Embraced Armor of Favor",
     "Flag": 51510080,
     "ItemLotParamId": 1510081,
-    "Id": 11113999
+    "Id": 11119999
   },
   {
     "Name": "Gauntlets of Favor",
     "Flag": 51510080,
     "ItemLotParamId": 1510082,
-    "Id": 11113999
+    "Id": 11119999
   },
   {
     "Name": "Leggings of Favor",
     "Flag": 51510080,
     "ItemLotParamId": 1510083,
-    "Id": 11113999
+    "Id": 11119999
   },
   {
     "Name": "Demon Titanite - Anor Londo Elevator",
@@ -2842,36 +2836,6 @@
     "Flag": 51510700,
     "ItemLotParamId": 1510700,
     "Id": 11110280
-  },
-  {
-    "Name": "Gold Coin - Anor Londo Mimic",
-    "Flag": 51510951,
-    "ItemLotParamId": 27801031,
-    "Id": 11110282
-  },
-  {
-    "Name": "Silver Coin - Anor Londo Mimic",
-    "Flag": 51510961,
-    "ItemLotParamId": 27801021,
-    "Id": 11110283
-  },
-  {
-    "Name": "Crystal Halberd",
-    "Flag": 51510971,
-    "ItemLotParamId": 27801011,
-    "Id": 11110263
-  },
-  {
-    "Name": "Occult Club",
-    "Flag": 51510981,
-    "ItemLotParamId": 27801001,
-    "Id": 11110279
-  },
-  {
-    "Name": "Lightning Spear",
-    "Flag": 51500991,
-    "ItemLotParamId": 27800001,
-    "Id": 11110244
   },
   {
     "Name": "Soul of a Nameless Soldier - New Londo Entrance",
@@ -3315,25 +3279,25 @@
     "Name": "Sage Robe",
     "Flag": 51700640,
     "ItemLotParamId": 1700640,
-    "Id": 11114999
+    "Id": 11119999
   },
   {
     "Name": "Traveling Gloves",
     "Flag": 51700640,
     "ItemLotParamId": 1700641,
-    "Id": 11114999
+    "Id": 11119999
   },
   {
     "Name": "Traveling Boots",
     "Flag": 51700640,
     "ItemLotParamId": 1700642,
-    "Id": 11114999
+    "Id": 11119999
   },
   {
     "Name": "Logan's Catalyst",
     "Flag": 51700641,
     "ItemLotParamId": 1700643,
-    "Id": 11114999
+    "Id": 11119999
   },
   {
     "Name": "Crystalline Helm",
@@ -3358,12 +3322,6 @@
     "Flag": 51700650,
     "ItemLotParamId": 1700653,
     "Id": 11110687
-  },
-  {
-    "Name": "Enchanted Falchion - Mimic",
-    "Flag": 51700951,
-    "ItemLotParamId": 27802001,
-    "Id": 11110385
   },
   {
     "Name": "Black Knight Helm",

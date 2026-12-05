@@ -123,11 +123,6 @@ namespace DSAP.Helpers
                 get => App.ControlsContext.TrackerMapTabSwitching;
                 set => App.ControlsContext.TrackerMapTabSwitching = value;
             }
-            public bool PauseInGestureMenu
-            {
-                get => App.ControlsContext.PauseInGestureMenu;
-                set => App.ControlsContext.PauseInGestureMenu = value;
-            }
             //public string ClientGUID
             //{
             //    get => ClientGUID;

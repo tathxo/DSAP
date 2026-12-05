@@ -2023,8 +2023,6 @@ public partial class App : Application
             await BonfireInjectorHelper.UpdateBonfires();
             AddressHelper.TrackBossDefeatsAsync();
 
-            HookHelper.InitPauseHook();
-
             var bossLocations = LocationHelper.GetBossFlagLocations();
             var itemLocations = LocationHelper.GetItemLotLocations();
             var bossExtraItemLocations = LocationHelper.GetBossExtraItemLotLocations();
@@ -2127,7 +2125,6 @@ public partial class App : Application
         Client.AddOverlayMessage("Disconnected from DSR");
         EmkHelper.ReleaseEvents(EmkControllers); // pointers in emk list become invalid on game restart
         BonfireInjectorHelper.ClearHookArea();
-        HookHelper.pauseHookActive = false;
         HookHelper.HookList = [];
     }
 }

@@ -47,7 +47,7 @@ namespace DSAP.Helpers
                     if (MiscHelper.IsInGame())
                     {
                         App.Client.AddOverlayMessage($"Error - check the client log");
-                        Log.Logger.Error("Different slotdetected than your previous connection to Archipelago.");
+                        Log.Logger.Error("Different slot detected than your previous connection to Archipelago.");
                         Log.Logger.Error("However, you are loaded into a save. Try again while not loaded in.");
                         return false;
                     }

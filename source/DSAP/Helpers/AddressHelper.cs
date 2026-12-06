@@ -465,9 +465,9 @@ namespace DSAP.Helpers
                 {
                     Log.Logger.Information("Shop locations still unchecked - Preventing Laurentius from moving on.");
                     // delay this for 500 ms so that any events can finish running (in case we checked flags before event processing completed)
-                    Task.Run(() =>
+                    Task.Run(async () =>
                     {
-                        Task.Delay(500);
+                        await Task.Delay(500);
                         // order of the flag changes below is important - otherwise the event that resets the flags can just re-run.
                         App.SetEventFlag(11020103, false); // turn off "Laurentius was told about Quelana" flag
                         App.SetEventFlag(11020575, false); // turn off "Laurentius moves on event ran" flag 
@@ -483,9 +483,9 @@ namespace DSAP.Helpers
                 if (os_shop_flags.Count() != 0)
                 {
                     Log.Logger.Information("Making both O+S armor sets available for purchase at Domhnall.");
-                    Task.Run(() =>
+                    Task.Run(async () =>
                     {
-                        Task.Delay(500);
+                        await Task.Delay(500);
                         foreach (var flag in os_shop_flags)
                         {
                             App.SetEventFlag(flag, false);
@@ -501,9 +501,9 @@ namespace DSAP.Helpers
             if (!isFlagOnInBuffer(flags, 11027240) && isFlagOnInBuffer(flags, 61322520) && isFlagOnInBuffer(flags, 61322640))
             {
                 Log.Logger.Information("All Griggs item purchased - allowing him to move on.");
-                Task.Run(() =>
+                Task.Run(async () =>
                 {
-                    Task.Delay(500);
+                    await Task.Delay(500);
                     App.SetEventFlag(11027240, true);
                 });
             }
@@ -528,9 +528,9 @@ namespace DSAP.Helpers
             {
                 Log.Logger.Information("Great Hollow Lizard spawning forced.");
                 // delay this for 500 ms so that any events can finish running (in case we checked flags before event processing completed)
-                Task.Run(() =>
+                Task.Run(async () =>
                 {
-                    Task.Delay(500);
+                    await Task.Delay(500);
                     for (int lizard = 0; lizard < 10; lizard++)
                     {
                         App.SetEventFlag(11325203 + 3 * lizard, true);
@@ -547,9 +547,9 @@ namespace DSAP.Helpers
             {
                 Log.Logger.Information("Reseting DA Prison Jailbreak flags.");
                 // delay this for 500 ms so that any events can finish running (in case we checked flags before event processing completed)
-                Task.Run(() =>
+                Task.Run(async () =>
                 {
-                    Task.Delay(500);
+                    await Task.Delay(500);
                     App.SetEventFlag(11700133, false); // reset "prison break event ran" (persistent)
                     App.SetEventFlag(11705101, false); // reset "prison break event ran" (temporary)
                 });
@@ -565,9 +565,9 @@ namespace DSAP.Helpers
             {
                 Log.Logger.Information("Removed warp-lock in DA prison / Painted World");
                 // delay this for 500 ms so that any events can finish running (in case we checked flags before event processing completed)
-                Task.Run(() =>
+                Task.Run(async () =>
                 {
-                    Task.Delay(500);
+                    await Task.Delay(500);
                     App.SetEventFlag(706, true); // reset "can warp" to true
                 });
             }
@@ -617,9 +617,9 @@ namespace DSAP.Helpers
                         continue;
 
                     numremoved++;
-                    Task.Run(() =>
+                    Task.Run(async () =>
                     {
-                        Task.Delay(100);
+                        await Task.Delay(100);
                         App.RemoveItemBag(thisflag);
                         App.SetEventFlag(thisflag, true);
                     });
@@ -647,9 +647,9 @@ namespace DSAP.Helpers
                         continue;
 
                     numremoved++;
-                    Task.Run(() =>
+                    Task.Run(async () =>
                     {
-                        Task.Delay(100);
+                        await Task.Delay(100);
                         App.SetEventFlag(thisflag, true);
                     });
                 }
@@ -818,9 +818,9 @@ namespace DSAP.Helpers
             if (flagsToSet.Count > 0)
             {
                 Log.Logger.Debug($"Setting {flagsToSet.Count} flags");
-                Task.Run(() =>
+                Task.Run(async () =>
                 {
-                    Task.Delay(100);
+                    await Task.Delay(100);
                     foreach (var flag in flagsToSet)
                     {
                         App.SetEventFlag((int)flag, true);
@@ -1050,9 +1050,9 @@ namespace DSAP.Helpers
                         if (!isFlagOnInBuffer(flags, dsrevent.Flag))
                         {
                             int setflag = dsrevent.Flag;
-                            Task.Run(() =>
+                            Task.Run(async () =>
                             {
-                                Task.Delay(100);
+                                await Task.Delay(100);
                                 App.SetEventFlag(setflag, true);
                             });
                         }
@@ -1139,9 +1139,9 @@ namespace DSAP.Helpers
 
                 if (!MiscHelper.IsInGame())
                     return;
-                Task.Run(() =>
+                Task.Run(async () =>
                 {
-                    Task.Delay(200);
+                    await Task.Delay(200);
                     foreach (var item in key_items)
                     {
                         Log.Logger.Warning($"Key Item Was not found in inventory: {item.Value.Name}.");

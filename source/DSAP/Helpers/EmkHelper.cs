@@ -129,9 +129,9 @@ namespace DSAP.Helpers
             // free the old area
             if (old_addr != 0)
             {
-                Task.Run(() =>
+                Task.Run(async () =>
                 {
-                    Task.Delay(200);
+                    await Task.Delay(200);
                     Memory.FreeMemory((nint)old_addr);
                 });
             }

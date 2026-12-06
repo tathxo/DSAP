@@ -35,7 +35,6 @@
     <None Remove="Resources\Shields.json" />
     <None Remove="Resources\Spells.json" />
     <None Remove="Resources\SpellTools.json" />
-    <None Remove="Resources\temp.json" />
     <None Remove="Resources\Traps.json" />
     <None Remove="Resources\UpgradeMaterials.json" />
     <None Remove="Resources\UsableItems.json" />
@@ -74,7 +73,6 @@
     <EmbeddedResource Include="Resources\Shields.json" />
     <EmbeddedResource Include="Resources\Spells.json" />
     <EmbeddedResource Include="Resources\SpellTools.json" />
-    <EmbeddedResource Include="Resources\temp.json" />
     <EmbeddedResource Include="Resources\Traps.json" />
     <EmbeddedResource Include="Resources\Embers.json" />
     <EmbeddedResource Include="Resources\UpgradeMaterials.json" />

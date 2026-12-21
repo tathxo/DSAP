@@ -1,13 +1,6 @@
 from pathlib import Path
 
-def check_hash(path: Path | str, hash: str) -> bool:
-  from hashlib import md5
-
-  with open(path, "rb") as f:
-    file_hash = md5(f.read()).hexdigest()
-  return file_hash == hash
-
-def create_patch(*args: list[str]) -> None:
+def create_patch() -> None:
   my_path = "C:\\Program Files (x86)\\Steam\\steamapps\\common\\DARK SOULS REMASTERED"
   #
   # patched_file = Path(my_path).joinpath('menu', 'menu_0.tpf.dcx')
@@ -30,6 +23,10 @@ def create_patch(*args: list[str]) -> None:
   print("patched md5=" + file_hash)
 
   bsdiff4.file_diff(vanilla_file, patched_file, result_file)
+
+  with open(result_file, "rb") as f:
+    file_hash = md5(f.read()).hexdigest()
+  print("diff md5=" + file_hash)
 
   print("Dark Souls Remastered patch created successfully!")
 # #

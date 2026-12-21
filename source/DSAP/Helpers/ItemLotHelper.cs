@@ -75,10 +75,18 @@ namespace DSAP.Helpers
                 int locId = ((int)k);
                 string target = v.Player.Name;
                 var lots = itemflags.Where(x => x.Id == locId);
+                byte rarity = 6; // filler by default
+                if ((v.Flags & Archipelago.MultiClient.Net.Enums.ItemFlags.NeverExclude) != 0) // useful
+                    rarity = 7;
+                if ((v.Flags & Archipelago.MultiClient.Net.Enums.ItemFlags.Advancement) != 0) // prog
+                    rarity = 8;
+                if ((v.Flags & Archipelago.MultiClient.Net.Enums.ItemFlags.Trap) != 0) // trap
+                    rarity = 8;
+
                 foreach (var lot in lots) /* found a location in our "item lots" */
                 {
                     ItemLotItem newLotItem = new ItemLotItem { };
-                    if (v.Player.Slot == App.Client.CurrentSession.ConnectionInfo.Slot) // it is us
+                    if (v.Player.Slot == App.Client.CurrentSession.ConnectionInfo.Slot) // it is for us
                     {
                         /* Found an item of our own, located in our own game. 
                                  * Validate that it's in the itemflags we've been given, and find the matching item. */
@@ -106,7 +114,7 @@ namespace DSAP.Helpers
                             newLotItem = prismStoneLotItem;
                         }
                     }
-                    else /* item not in own game, put the relevant id item instead */
+                    else /* item not for own game, put the relevant id item instead */
                     {
                         Log.Logger.Verbose($"Item {i}/{locId} for target = {target}");
                         newLotItem = new ItemLotItem
@@ -124,7 +132,7 @@ namespace DSAP.Helpers
                     /* add the found location->item to the replacement dictionary */
                     var newitemlot = new ItemLot
                     {
-                        Rarity = 1,
+                        Rarity = rarity,
                         GetItemFlagId = -1,
                         CumulateNumFlagId = -1,
                         CumulateNumMax = 0,

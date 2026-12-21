@@ -203,9 +203,10 @@ namespace DSAP.Helpers
             var lotFlags = LocationHelper.GetBonfireFlagLocations();
             Location thisLoc = (Location)lotFlags.FirstOrDefault(x => x.Name == name);
 
-            ulong Address = thisLoc.Address;
+            var baseAddress = AddressHelper.GetEventFlagsOffset();
+            ulong Address = baseAddress + thisLoc.Address;
             int AddressBit = thisLoc.AddressBit;
-
+            
             int wholebyte = Memory.ReadByte(Address);
             int bit = 0;
             if ((wholebyte & (1 << AddressBit)) != 0)

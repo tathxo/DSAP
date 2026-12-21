@@ -82,11 +82,11 @@ Special thanks to:
 * HotPocketRemix, for his [DSEventScriptTools](https://github.com/HotPocketRemix/DSEventScriptTools), as well as for creating the original [Dark Souls Item Randomizer](https://www.nexusmods.com/darksoulsremastered/mods/86), which is a ton of fun to play & has been an inspiration and motivation to improve this one.
 * Tremwil for [an excellent writeup](https://me3.help/en/latest/blog/posts/arxan-reversing-1/) about certain weird/fraught internals of the game
 * [?WikiName? (the souls modding wiki)](https://www.soulsmodding.com/doku.php?id=start) and its editors/contributers - for easily referencable + readable param information, map names, tool guides and tutorials, links to flags, etc.
-* Modders in the `?ServerName?` discord server, including Axi! (axd1x8a), fiend (treacherousfiend), and Natalie (nex3), for answering my (sometimes naive/vauge/simplistic) questions
+* MetalCrow, Wulf (wulf2k), and fiend for DSR decompilation and documention work
+* Modders in the `?ServerName?` discord server, including Axi! (axd1x8a), fiend (treacherousfiend), and Natalie (nex3), for answering my (sometimes naive/vauge/simplistic) questions.
 * The players in the `Archipelago` discord's `#dark-souls-remastered` channel providing feedback and reports of issues, as well as for providing tech support and help to other players.
 
 Special thanks to the creators of the following tools:
-* [Smithbox](https://github.com/vawser/Smithbox) by Vawser, and all the others who contributed to it, for being an excellent tool for examining game data
 * [DarkScript3](https://github.com/AinTunez/DarkScript3), created by AinTunez and maintained by thefifthmatt, useful for examining game event data and learning about the game, as well providing event instruction and parameter descriptions.
 * [DSEventScriptTools](https://github.com/HotPocketRemix/DSEventScriptTools), created by HotPocketRemix, which served as another very useful tool for looking and searching through the game's event information.
 * [DSR Debug Menu mod](https://www.nexusmods.com/darksoulsremastered/mods/266), created by horkrux, which has saved me a ton of time and let me poke around in game to learn about what information it has

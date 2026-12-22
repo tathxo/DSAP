@@ -424,6 +424,16 @@ namespace DSAP.Helpers
                 ngp_emk_2.MapId3 = 180;
                 result.Add(ngp_emk_2);
             }
+
+            // block events 1102055 and 11020410 for Firelink Shrine Firekeeper (Anastacia of Astora) and Lautrec
+            {
+                var fs_firekeeper_emk = new EmkController("Anastacia Killed", "none", Enums.DsrEventType.GENERIC, 11020555, 0, 0, 0);
+                fs_firekeeper_emk.MapId3 = 102;
+                result.Add(fs_firekeeper_emk);
+                var fs_lautrec_emk = new EmkController("Lautrec Exits Firelink", "none", Enums.DsrEventType.GENERIC, 11020410, 0, 0, 0);
+                fs_lautrec_emk.MapId3 = 102;
+                result.Add(fs_lautrec_emk);
+            }
             
             return result;
         }
